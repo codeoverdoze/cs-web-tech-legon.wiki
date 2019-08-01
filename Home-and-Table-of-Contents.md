@@ -1,6 +1,6 @@
 ## Welcome to the CSCD311 wiki!
 
-This wiki contains all the need information and resources required to take this course. 
+This wiki contains all the needed information and resources required to take this course. 
 Students are encouraged to visit this wiki regularly, study the material provided, and try out examples and demos.
 
 ### Week 0: Foundation of Web Technologies
