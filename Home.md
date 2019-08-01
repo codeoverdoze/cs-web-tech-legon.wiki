@@ -8,5 +8,5 @@ Students are required to cover all the material contained in this section before
 
 |Item | Purpose | Link | Exercise |
 |----:|:--------|:-----|:---------|
-|1.   |Understanding how the web works is essential to your understanding of how to engineer a web application         |[Basic concepts of web applications, how they work and the HTTP protocol](https://www.youtube.com/watch?v=RsQ1tFLwldY)| In your own words describe with the aid of a diagram, the architecture of the web. Not less than 300 words.|
+|1.   |Understanding how the web works|[Basic concepts of web applications](https://www.youtube.com/watch?v=RsQ1tFLwldY)| In not less than 300 words, describe with the aid of a diagram, the architecture of the web.|
   
