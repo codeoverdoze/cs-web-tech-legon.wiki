@@ -9,4 +9,6 @@ Students are required to cover all the material contained in this section before
 |Item | Purpose | Link | Exercise |
 |----:|:--------|:-----|:---------|
 |1.   |Understanding how the web works|[Basic concepts of web applications](https://www.youtube.com/watch?v=RsQ1tFLwldY)| In not less than 300 words, describe with the aid of a diagram, the architecture of the web.|
+|2.| Understanding REST APIs| [REST API Concepts](https://www.youtube.com/watch?v=7YcW25PHnAA)| |
+
   
