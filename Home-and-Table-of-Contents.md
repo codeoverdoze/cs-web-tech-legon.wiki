@@ -67,25 +67,25 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
 |3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
 |4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
 |5.   |Extending built-in classes|[Extending classes](http://javascript.info/object-methods)|
-|6.   |Constructor Functions| [Constructor, Operator "new"](http://javascript.info/constructor-new)|
-|7.   |Methods of Primitives| | |
-|8.   |Arrays| | |
-|9.   |Array Methods| | |
-|10.   |Iterables| | |
-|11.   |Map and Set| | |
-|12.   |Object.keys, values, entries| | |
-|13.   |Destructuring Assignment| | |
-|14.   |Date and Time| | |
-|15.   |JavaScript Object Notation| | |
-|16.   |Recursion | | |
-|17.   |Rest parameters and spread operator | | |
-|18.   |Closure | | |
-|19.   |Global Object | | |
-|20.   |Function Object, NFE | | |
-|21.   |The "new" Funciton Syntax | | |
-|22.   |Scheduling | | |
-|23.   |Function Binding | | |
-|24.   |Currying and Partials | | |
+|6.   |Class checking: "instanceof"| [Class checking: "instanceof"](http://javascript.info/constructor-new)|
+|7.   |Error Handling| | |
+|8.   |Custom Errors, Extending errors| | |
+|9.   |Introduction to Callback Functions| | |
+|10.   |Itroduction to Promises| | |
+|11.   |Promises Chaining| | |
+|12.   |Error handlig with promises| | |
+|13.   |Promise API| | |
+|14.   |Promisification| | |
+|15.   |Micro Tasks| | |
+|16.   |Async/Await | | |
+|17.   |Introduction to Modules | | |
+|18.   |Exports and Imports | | |
+|19.   |Dynamic Imports | | |
+|20.   |Document Object Model | | |
+|21.   |Introduction to events | | |
+|22.   |UI Events | | |
+|23.   |Forms and Control | | |
+|24.   |Network Requests | | |
 
 
   
