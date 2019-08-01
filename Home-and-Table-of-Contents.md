@@ -21,7 +21,7 @@ Students are required to cover all the material contained in this section before
 ## Week 1: Introduction to JavaScript
 Students will be introduced to JavaScript from the very basic concepts to advanced topics with simple, but detailed explanations. This introduction assumes prior exposure to other programming languages and familiarity with concepts like OOP and FP. Students are also expected to be comfortable using the terminal for executing tasks like package installation. Students are free to adopt any Integrated Development Environment of their choosing. [VS Code](https://code.visualstudio.com/download) and [WebStorm](https://www.jetbrains.com/webstorm/download/) are recommended options.
  
-###Presentation Slides
+### Presentation Slides
 [Introduction to JavaScript](https://gitpitch.com)
 
 |Item | Topic | Link |
