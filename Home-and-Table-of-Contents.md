@@ -17,5 +17,13 @@ Students are required to cover all the material contained in this section before
 ### Week 1: Introduction to JavaScript
 Students will be introduced to JavaScript from the very basic concepts to advanced topics with simple, but detailed explanations. This introduction assumes prior exposure to other programming languages and familiarity with concepts like OOP. Students are also expected to be comfortable using the terminal for executing tasks like package installation. Students are free to adopt any Integrated Development Environment of their choosing.
 
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |JavaScript Functions|[Functions](http://javascript.info/function-basics)|
+|2.   |Functions Expressions and Arrow Functions|[Function Expressions and Arrows](http://javascript.info/function-expressions-arrows)|
+|3.   |JavaScript Objects|[Objects](http://javascript.info/object)|
+|4.   |Garbage Collections in JS|[Garbage Collection](http://javascript.info/garbage-collection)|
+|5.   |JavaScript Object Methods|[Object methods, "this"](http://javascript.info/object-methods)|
+
 
   
