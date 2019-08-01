@@ -1,9 +1,9 @@
-## Welcome to the CSCD311 wiki!
+# Welcome to the CSCD311 wiki!
 
 This wiki contains all the needed information and resources required to successfully complete this course. 
 Students are encouraged to visit this wiki regularly, study the material provided, and try out examples and demos.
 
-### Week 0: Foundation of Web Technologies
+## Week 0: Foundation of Web Technologies
 Students are required to cover all the material contained in this section before the start of the semester. The content of this section are foundational concepts and are necessary for a thorough understanding of the rest of the material.
 
 |Item | Purpose | Link | Exercise |
@@ -15,8 +15,11 @@ Students are required to cover all the material contained in this section before
 |4.|Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)| |
 
 
-### Week 1: Introduction to JavaScript
-Students will be introduced to JavaScript from the very basic concepts to advanced topics with simple, but detailed explanations. This introduction assumes prior exposure to other programming languages and familiarity with concepts like OOP. Students are also expected to be comfortable using the terminal for executing tasks like package installation. Students are free to adopt any Integrated Development Environment of their choosing.
+***
+
+
+## Week 1: Introduction to JavaScript
+Students will be introduced to JavaScript from the very basic concepts to advanced topics with simple, but detailed explanations. This introduction assumes prior exposure to other programming languages and familiarity with concepts like OOP and FP. Students are also expected to be comfortable using the terminal for executing tasks like package installation. Students are free to adopt any Integrated Development Environment of their choosing.
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
