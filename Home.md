@@ -14,7 +14,7 @@ Students are required to cover all the material contained in this section before
 |4.|Understanding HTML5|[HTML5 Cheat Sheet](https://www.webfx.com/data/html5-cheat-sheet/)| |
 
 
-### Week 0: Introduction to JavaScript
+### Week 1: Introduction to JavaScript
 
 
 
