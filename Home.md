@@ -3,7 +3,7 @@
 This wiki contains all the need information and resources required to take this course. 
 Students are encouraged to visit this wiki regularly, study the material provided, and try out examples and demos.
 
-### Week 0
+### Week 0: Foundation of Web Technologies
 Students are required to cover all the material contained in this section before the start of the semester. The content of this section are foundational concepts and are necessary for a thorough understanding of the rest of the material.
 
 |Item | Purpose | Link | Exercise |
@@ -12,6 +12,10 @@ Students are required to cover all the material contained in this section before
 |2.| Understanding REST APIs| [REST API Concepts](https://www.youtube.com/watch?v=7YcW25PHnAA)| |
 |3.| Understanding Version Control using Git| [Version Control Basics](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)|Perform the following tasks off-hand: * Clone, * Checkout, * Pull, * Push, * Commit, * Add |
 |4.|Understanding HTML5|[HTML5 Cheat Sheet](https://www.webfx.com/data/html5-cheat-sheet/)| |
+
+
+### Week 0: Introduction to JavaScript
+
 
 
   
