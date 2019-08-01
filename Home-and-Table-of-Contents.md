@@ -18,7 +18,7 @@ Students are required to cover all the material contained in this section before
 ***
 
 
-## Week 1: Introduction to JavaScript
+## Week 1: Introduction to JavaScript (Part I)
 Students will be introduced to JavaScript from the very basic concepts to advanced topics with simple, but detailed explanations. This introduction assumes prior exposure to other programming languages and familiarity with concepts like OOP and FP. Students are also expected to be comfortable using the terminal for executing tasks like package installation. Students are free to adopt any Integrated Development Environment of their choosing. [VS Code](https://code.visualstudio.com/download) and [WebStorm](https://www.jetbrains.com/webstorm/download/) are recommended options.
  
 ### Presentation Slides
@@ -51,6 +51,41 @@ Students will be introduced to JavaScript from the very basic concepts to advanc
 |23.   |Function Binding | | |
 |24.   |Currying and Partials | | |
 
+***
+
+
+## Week 2: Introduction to JavaScript (Part II)
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Introduction to JavaScript (Part II)](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+|5.   |Extending built-in classes|[Extending classes](http://javascript.info/object-methods)|
+|6.   |Constructor Functions| [Constructor, Operator "new"](http://javascript.info/constructor-new)|
+|7.   |Methods of Primitives| | |
+|8.   |Arrays| | |
+|9.   |Array Methods| | |
+|10.   |Iterables| | |
+|11.   |Map and Set| | |
+|12.   |Object.keys, values, entries| | |
+|13.   |Destructuring Assignment| | |
+|14.   |Date and Time| | |
+|15.   |JavaScript Object Notation| | |
+|16.   |Recursion | | |
+|17.   |Rest parameters and spread operator | | |
+|18.   |Closure | | |
+|19.   |Global Object | | |
+|20.   |Function Object, NFE | | |
+|21.   |The "new" Funciton Syntax | | |
+|22.   |Scheduling | | |
+|23.   |Function Binding | | |
+|24.   |Currying and Partials | | |
 
 
   
