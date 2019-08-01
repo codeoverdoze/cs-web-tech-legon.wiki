@@ -22,7 +22,7 @@ Students are required to cover all the material contained in this section before
 Students will be introduced to JavaScript from the very basic concepts to advanced topics with simple, but detailed explanations. This introduction assumes prior exposure to other programming languages and familiarity with concepts like OOP and FP. Students are also expected to be comfortable using the terminal for executing tasks like package installation. Students are free to adopt any Integrated Development Environment of their choosing. [VS Code](https://code.visualstudio.com/download) and [WebStorm](https://www.jetbrains.com/webstorm/download/) are recommended options.
  
 ### Presentation Slides
-[Introduction to JavaScript](https://gitpitch.com)
+[Introduction to JavaScript (Part I)](https://gitpitch.com)
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
@@ -31,6 +31,26 @@ Students will be introduced to JavaScript from the very basic concepts to advanc
 |3.   |JavaScript Objects|[Objects](http://javascript.info/object)|
 |4.   |Garbage Collections in JS|[Garbage Collection](http://javascript.info/garbage-collection)|
 |5.   |JavaScript Object Methods|[Object methods, "this"](http://javascript.info/object-methods)|
+|6.   |Constructor Functions| [Constructor, Operator "new"](http://javascript.info/constructor-new)|
+|7.   |Methods of Primitives| | |
+|8.   |Arrays| | |
+|9.   |Array Methods| | |
+|10.   |Iterables| | |
+|11.   |Map and Set| | |
+|12.   |Object.keys, values, entries| | |
+|13.   |Destructuring Assignment| | |
+|14.   |Date and Time| | |
+|15.   |JavaScript Object Notation| | |
+|16.   |Recursion | | |
+|17.   |Rest parameters and spread operator | | |
+|18.   |Closure | | |
+|19.   |Global Object | | |
+|20.   |Function Object, NFE | | |
+|21.   |The "new" Funciton Syntax | | |
+|22.   |Scheduling | | |
+|23.   |Function Binding | | |
+|24.   |Currying and Partials | | |
+
 
 
   
