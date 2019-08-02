@@ -104,5 +104,39 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
 |23.   |Forms and Control | | |
 |24.   |Network Requests | | |
 
+***
 
-  
+## Week 3: Getting Started with NodeJS
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with NodeJS](https://gitpitch.com)
+
+### Lab Exercise
+[NodeJS Fundamentals](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 4: Express In Action
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[NodeJS Fundamentals](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
