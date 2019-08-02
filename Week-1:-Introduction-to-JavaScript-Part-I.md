@@ -9,7 +9,8 @@ Think features like animated graphics, photo slideshows, autocomplete text sugge
 Students are expected to have some experience with programming. Familiarity and mastery of fundamental programming techniques is required. These include:
 * The concept of variable declaration
 * Looping constructs such as **for**, **while**, **do-while** and **for-each** etc.
-* Conditional constructs such as **if-else**, **switch-case**, **tenary-operation** etc.
+* Conditional constructs such as **if-else**, **switch-case**, **ternary-operation** etc.
+* Object-Oriented Programming Concepts like **inheritance**, **abstraction**, **encapsulation**, **polymorphism**
 
 
 
@@ -25,3 +26,4 @@ After this week/session, Students should :
 * [Functions in JavaScript](https://eloquentjavascript.net/03_functions.html)
 * [Objects and Arrays](https://eloquentjavascript.net/04_data.html)
 * [Higher Order Functions](https://eloquentjavascript.net/05_higher_order.html)
+* [Secret Life of Objects](https://eloquentjavascript.net/06_object.html)
