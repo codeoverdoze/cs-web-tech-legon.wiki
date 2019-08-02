@@ -124,7 +124,7 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
 
 ***
 
-## Week 4: Building web servers
+## Week 4: Building web servers (Part I)
 Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
  
 ### Presentation Slides
@@ -140,3 +140,146 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
 |3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
 |4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
 
+***
+
+## Week 5: Building web servers (Part II)
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 6: Frontend with HTML, CSS &amp; JavaScript
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 7: Frontend development with React (Part I)
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 8: Frontend development with React (Part II)
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 9: Frontend Development with React (Part III)
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 10: Mobile App Development with React Native (Part I)
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 11: Mobile App Development with React Native (Part II)
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+
+***
+
+## Week 12: Real-time data with Web Sockets
+Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+ 
+### Presentation Slides
+[Getting Started with Express](https://gitpitch.com)
+
+### Lab Exercise
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
+
+|Item | Topic | Link |
+|----:|:--------|:-----|
+|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
+|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
+|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
+|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
