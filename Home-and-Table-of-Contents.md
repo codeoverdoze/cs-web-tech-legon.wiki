@@ -10,7 +10,7 @@ Students are encouraged to visit this wiki regularly, study the material provide
 * [ReactJS Docs](https://reactjs.org/tutorial/tutorial.html)
 * [Express](https://expressjs.org)
 * [NodeJS](https://nodejs.org/en)
-* [Mongoose Guides](https://mongoose.com/docs/guide.html)
+* [Mongoose Guides](https://mongoosejs.com/docs/guide.html)
 
 
 
