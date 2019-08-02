@@ -131,7 +131,7 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
 [Getting Started with Express](https://gitpitch.com)
 
 ### Lab Exercise
-[NodeJS Fundamentals](https://gitpitch.com)
+[Building REST APIs with NodeJS and Express](https://gitpitch.com)
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
