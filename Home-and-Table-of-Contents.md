@@ -124,7 +124,7 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
 
 ***
 
-## Week 4: Express In Action
+## Week 4: Building web servers
 Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
  
 ### Presentation Slides
