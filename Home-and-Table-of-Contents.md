@@ -21,8 +21,9 @@ Students are required to cover all the material contained in this section before
 |1.   |Understanding how the web works|[Basic concepts of web applications](https://www.youtube.com/watch?v=RsQ1tFLwldY)| In not less than 300 words, describe with the aid of a diagram, the architecture of the web.|
 |2.| Understanding REST APIs| [REST API Concepts](https://www.youtube.com/watch?v=7YcW25PHnAA)| |
 |3.| Understanding Version Control using Git| [Version Control Basics](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)|Perform the following tasks off-hand: Clone, Checkout, Pull, Push, Commit, Add |
-|4.|Understanding HTML5|[HTML5 Cheat Sheet](https://htmlreference.io/)| |
-|5.|Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)| |
+|4.| Understanding HTML5|[HTML5 Cheat Sheet](https://htmlreference.io/)| |
+|5.| Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)| |
+|6.| Understanding how web browsers work | [Web browser internals](https://medium.com/@monica1109/how-does-web-browsers-work-c95ad628a509)| |
 
 
 ***
