@@ -3,6 +3,17 @@
 This wiki contains all the needed information and resources required to successfully complete this course. 
 Students are encouraged to visit this wiki regularly, study the material provided, and try out examples and demos.
 
+### Some resources:
+* [JavaScript dot Info](https://javascript.info)
+* [React Native](https://facebook.github.io/react-native/)
+* [ReactJS Docs](https://reactjs.org/tutorial/tutorial.html)
+* [Express](https://expressjs.org)
+* [NodeJS](https://nodejs.org/en)
+* [Mongoose Guides](https://mongoose.com/docs/guide.html)
+
+
+
+
 ## Week 0: Foundation of Web Technologies
 Students are required to cover all the material contained in this section before the start of the semester. The content of this section are foundational concepts and are necessary for a thorough understanding of the rest of the material.
 
