@@ -22,7 +22,7 @@ Students are required to cover all the material contained in this section before
 |2.| Understanding REST APIs| [REST API Concepts](https://www.youtube.com/watch?v=7YcW25PHnAA)| |
 |3.| Understanding Version Control using Git| [Version Control Basics](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)|Perform the following tasks off-hand: Clone, Checkout, Pull, Push, Commit, Add |
 |4.|Understanding HTML5|[HTML5 Cheat Sheet](https://htmlreference.io/)| |
-|4.|Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)| |
+|5.|Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)| |
 
 
 ***
