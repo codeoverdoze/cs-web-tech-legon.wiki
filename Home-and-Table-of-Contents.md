@@ -4,14 +4,13 @@ This wiki contains all the needed information and resources required to successf
 Students are encouraged to visit this wiki regularly, study the material provided, and try out examples and demos.
 
 ### Some resources:
-* [JavaScript Info](https://javascript.info){:target="_blank"}
-* [Eloquent JavaScript](https://eloquentjavascript.net/){:target="_blank"}
-* [React Native](https://facebook.github.io/react-native/){:target="_blank"}
-* [ReactJS Docs](https://reactjs.org/tutorial/tutorial.html){:target="_blank"}
-* [Express](https://expressjs.org){:target="_blank"}
-* [NodeJS](https://nodejs.org/en){:target="_blank"}
-* [Mongoose Guides](https://mongoosejs.com/docs/index.html){:target="_blank"}
-
+* [JavaScript Info](https://javascript.info)
+* [Eloquent JavaScript](https://eloquentjavascript.net/)
+* [React Native](https://facebook.github.io/react-native/)
+* [ReactJS Docs](https://reactjs.org/tutorial/tutorial.html)
+* [Express](https://expressjs.org)
+* [NodeJS](https://nodejs.org/en)
+* [Mongoose Guides](https://mongoosejs.com/docs/index.html)
 
 
 ## Week 0: Foundation of Web Technologies
@@ -19,11 +18,11 @@ Students are required to cover all the material contained in this section before
 
 |Item | Purpose | Link | Exercise |
 |----:|:--------|:-----|:---------|
-|1.   |Understanding how the web works|[Basic concepts of web applications](https://www.youtube.com/watch?v=RsQ1tFLwldY){:target="_blank"}| In not less than 300 words, describe with the aid of a diagram, the architecture of the web.|
-|2.| Understanding REST APIs| [REST API Concepts](https://www.youtube.com/watch?v=7YcW25PHnAA){:target="_blank"}| |
-|3.| Understanding Version Control using Git| [Version Control Basics](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/){:target="_blank"}|Perform the following tasks off-hand: Clone, Checkout, Pull, Push, Commit, Add |
-|4.|Understanding HTML5|[HTML5 Cheat Sheet](https://htmlreference.io/){:target="_blank"}| |
-|4.|Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/){:target="_blank"}| |
+|1.   |Understanding how the web works|[Basic concepts of web applications](https://www.youtube.com/watch?v=RsQ1tFLwldY)| In not less than 300 words, describe with the aid of a diagram, the architecture of the web.|
+|2.| Understanding REST APIs| [REST API Concepts](https://www.youtube.com/watch?v=7YcW25PHnAA)| |
+|3.| Understanding Version Control using Git| [Version Control Basics](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)|Perform the following tasks off-hand: Clone, Checkout, Pull, Push, Commit, Add |
+|4.|Understanding HTML5|[HTML5 Cheat Sheet](https://htmlreference.io/)| |
+|4.|Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)| |
 
 
 ***
