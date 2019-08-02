@@ -24,3 +24,4 @@ After this week/session, Students should :
 ### Reading Resources:
 * [Functions in JavaScript](https://eloquentjavascript.net/03_functions.html)
 * [Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+* [Higher Order Functions](https://eloquentjavascript.net/05_higher_order.html)
