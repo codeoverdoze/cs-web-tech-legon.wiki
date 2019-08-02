@@ -4,7 +4,8 @@ This wiki contains all the needed information and resources required to successf
 Students are encouraged to visit this wiki regularly, study the material provided, and try out examples and demos.
 
 ### Some resources:
-* [JavaScript dot Info](https://javascript.info)
+* [JavaScript Info](https://javascript.info)
+* [Eloquent JavaScript](https://eloquentjavascript.net/)
 * [React Native](https://facebook.github.io/react-native/)
 * [ReactJS Docs](https://reactjs.org/tutorial/tutorial.html)
 * [Express](https://expressjs.org)
