@@ -20,6 +20,7 @@ After this week/session, Students should :
 * Be comfortable with the concept of functions in JavaScript
 * Be able to create functions through function declaration, function expression, and arrow functions
 * Have a thorough understanding of Garbage Collection in JavaScript
+* Explain and appreciate the use of Higher Order Functions
 
 
 ### Reading Resources:
