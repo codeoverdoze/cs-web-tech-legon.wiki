@@ -5,6 +5,15 @@ JavaScript is a scripting language used to create and control dynamic website co
 
 Think features like animated graphics, photo slideshows, autocomplete text suggestions, and interactive forms. Or even better, think about web features you completely take for granted, like when your Facebook timeline updates on your screen or Google suggests search terms based on a few letters you’ve typed into your search bar. In both cases, that’s JavaScript in action.
 
+### Prerequisites
+Students are expected to have some experience with programming. Familiarity and mastery of fundamental programming techniques is required. These include:
+* The concept of variable declaration
+* Looping constructs such as **for**, **while**, **do-while** and **for-each** etc.
+* Conditional constructs such as **if-else**, **switch-case**, **tenary-operation** etc.
+
+
+
+
 ### Learning Objectives
 After this week/session, Students should :
 * Be comfortable with the concept of functions in JavaScript
