@@ -22,5 +22,5 @@ After this week/session, Students should :
 
 
 ### Reading Resources:
-[Functions in JavaScript](https://eloquentjavascript.net/03_functions.html)
-[Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+* [Functions in JavaScript](https://eloquentjavascript.net/03_functions.html)
+* [Objects and Arrays](https://eloquentjavascript.net/04_data.html)
