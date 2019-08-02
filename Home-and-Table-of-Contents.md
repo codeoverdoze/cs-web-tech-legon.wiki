@@ -35,6 +35,9 @@ Students will be introduced to JavaScript from the very basic concepts to advanc
 ### Presentation Slides
 [Introduction to JavaScript (Part I)](https://gitpitch.com)
 
+### Lab Exercise
+[JavaScript Fundamentals](https://gitpitch.com)
+
 |Item | Topic | Link |
 |----:|:--------|:-----|
 |1.   |JavaScript Functions|[Functions](http://javascript.info/function-basics)|
@@ -70,6 +73,9 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
  
 ### Presentation Slides
 [Introduction to JavaScript (Part II)](https://gitpitch.com)
+
+### Lab Exercise
+[Advanced JavaScript](https://gitpitch.com)
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
