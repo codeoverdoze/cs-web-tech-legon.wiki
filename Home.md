@@ -8,22 +8,19 @@ Students are encouraged to visit this wiki regularly, study the material provide
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
 * [React Native](https://facebook.github.io/react-native/)
 * [ReactJS Docs](https://reactjs.org/tutorial/tutorial.html)
-* [Express](https://expressjs.org)
-* [NodeJS](https://nodejs.org/en)
-* [Mongoose Guides](https://mongoosejs.com/docs/index.html)
 
 
 ## Week 0: Foundation of Web Technologies
-Students are required to cover all the material contained in this section before the start of the semester. The content of this section are foundational concepts and are necessary for a thorough understanding of the rest of the material.
+Students are required to cover all the material contained in this section before the start of the semester. The content of this section are foundational concepts and is necessary for a thorough understanding of the rest of the material.
 
-|Item | Purpose | Link | Exercise |
-|----:|:--------|:-----|:---------|
-|1.   |Understanding how the web works|[Basic concepts of web applications](https://www.youtube.com/watch?v=RsQ1tFLwldY)| In 300 words or more, describe with the aid of a diagram, the architecture of the web.|
+|Item | Purpose | Link |
+|----:|:--------|:-----|
+|1.   |Understanding how the web works|[Basic concepts of web applications](https://www.youtube.com/watch?v=RsQ1tFLwldY)| 
 |2.| Understanding REST APIs| [REST API Concepts](https://www.youtube.com/watch?v=7YcW25PHnAA)| |
-|3.| Understanding Version Control using Git| [Version Control Basics](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)|Perform the following tasks off-hand: Clone, Checkout, Pull, Push, Commit, Add |
-|4.| Understanding HTML5|[HTML5 Cheat Sheet](https://htmlreference.io/)| |
-|5.| Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)| |
-|6.| Understanding how web browsers work | [Web browser internals](https://medium.com/@monica1109/how-does-web-browsers-work-c95ad628a509)| |
+|3.| Understanding Version Control using Git| [Version Control Basics](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)|
+|4.| Understanding HTML5|[HTML5 Cheat Sheet](https://htmlreference.io/)|
+|5.| Understanding CSS3|[CSS3 Cheat Sheet](https://cssreference.io/)|
+|6.| Understanding how web browsers work | [Web browser internals](https://medium.com/@monica1109/how-does-web-browsers-work-c95ad628a509)|
 
 
 ***
