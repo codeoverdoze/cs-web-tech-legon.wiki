@@ -68,63 +68,63 @@ Students will be introduced to JavaScript from the very basic concepts to advanc
 ***
 
 
-## Week 2: Introduction to JavaScript (Part II)
-Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+## Week 2: Introduction to React
+Building efficient web and mobile interfaces are often challenging and requires the use of imperative logic. React enables you to declaratively describe user interfaces in terms of their state, and it will do the heavy lifting of natively building them for you. First, you will see how to design class components and stateful function components, how to one-way flow data and behavior in a component tree, and how to read and update state elements. Then, you will delve into modern JavaScript features used with React like arrow functions, destructuring rest and spread operators, classes, async/await, and more.
+
+### Resources
+[Official React Documentation (https://reactjs.org)]
  
 ### Presentation Slides
-[Introduction to JavaScript (Part II)](https://gitpitch.com)
+[Introduction to React](https://gitpitch.com)
 
 ### Lab Exercise
-[Advanced JavaScript](https://gitpitch.com)
+[Introduction to React](https://gitpitch.com)
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
-|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
-|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
-|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
-|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
-|5.   |Extending built-in classes|[Extending classes](http://javascript.info/object-methods)|
-|6.   |Class checking: "instanceof"| [Class checking: "instanceof"](http://javascript.info/constructor-new)|
-|7.   |Error Handling| | |
-|8.   |Custom Errors, Extending errors| | |
-|9.   |Introduction to Callback Functions| | |
-|10.   |Itroduction to Promises| | |
-|11.   |Promises Chaining| | |
-|12.   |Error handlig with promises| | |
-|13.   |Promise API| | |
-|14.   |Promisification| | |
-|15.   |Micro Tasks| | |
-|16.   |Async/Await | | |
-|17.   |Introduction to Modules | | |
-|18.   |Exports and Imports | | |
-|19.   |Dynamic Imports | | |
-|20.   |Document Object Model | | |
-|21.   |Introduction to events | | |
-|22.   |UI Events | | |
-|23.   |Forms and Control | | |
-|24.   |Network Requests | | |
+|1.   | Installation and configuration of development environment|
+|2.   | Introduction to JSX|
+|3.   | Rendering Elements|
+|4.   | Components and Props |
+|5.   | State and Lifecycle |
+|6.   | Handling Events |
+|7.   | Conditional Rendering|
+|8.   | Lists and Keys |
+|9.   | Forms |
+|10.   | Lifting State Up |
+|11.   | Composition vs Inheritance |
+|12.   | Thinking In React |
 
 ***
 
-## Week 3: Getting Started with NodeJS
+## Week 3: Introduction to React Part II
 Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
- 
+
+### Resources
+[Official React Documentation (https://reactjs.org)]
+
 ### Presentation Slides
-[Getting Started with NodeJS](https://gitpitch.com)
+[Introduction to React Part II](https://gitpitch.com)
 
 ### Lab Exercise
-[NodeJS Fundamentals](https://gitpitch.com)
+[Introduction to React Part II](https://gitpitch.com)
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
-|1.   |Basic Syntax of Classes|[Class basic syntax](http://javascript.info/function-basics)|
-|2.   |Class Inheritance|[Class Inheritance](http://javascript.info/function-expressions-arrows)|
-|3.   |Static Properties and Methods|[Static Properties and Methods](http://javascript.info/object)|
-|4.   |Private and Protected properties and methods|[Private and Protected Properties](http://javascript.info/garbage-collection)|
+|1.   | Context |
+|2.   | Higher-Order Components |
+|3.   | JSX In Depth|
+|4.   | ReactDOM |
+|5.   | Introducing Hooks |
+|6.   | Hooks at a Glance |
+|7.   | Introducing Hooks |
+|8.   | Using the State Hook |
+|9.   | Rules Hooks |
+|10.   | Building Your Own Hooks |
 
 ***
 
-## Week 4: Building web servers (Part I)
+## Week 4: Introduction to React Native (Part I)
 Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
  
 ### Presentation Slides
