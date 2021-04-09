@@ -144,7 +144,7 @@ Students will continue with more advanced topics in JavaScript ensuring a sound 
 ***
 
 ## Week 6: Consuming APIs (GraphQL & REST)
-Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+APIs are what we can use to supercharge our React applications with data. There are certain operations that can’t be done on the client-side, so these operations are implemented on the server-side. We can then use the APIs to consume the data on the client side. In this session, we delve into API consumption of the 2 dominant technologies for serving APIs (REST and GraphQL). Although there are other technologies like SOAP, only a few legacy applications still make use of them. Knowing how to consume GraphSQL and REST endpoints should be enough to survive in today's Tech ecosystem.
  
 ### Presentation Slides
 [Getting Started with Express](https://gitpitch.com)
