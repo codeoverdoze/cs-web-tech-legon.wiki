@@ -37,30 +37,16 @@ Students will be introduced to JavaScript from the very basic concepts to advanc
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
-|1.   |JavaScript Functions|[Functions](http://javascript.info/function-basics)|
-|2.   |Functions Expressions and Arrow Functions|[Function Expressions and Arrows](http://javascript.info/function-expressions-arrows)|
-|3.   |JavaScript Objects|[Objects](http://javascript.info/object)|
-|4.   |Garbage Collections in JS|[Garbage Collection](http://javascript.info/garbage-collection)|
-|5.   |JavaScript Object Methods|[Object methods, "this"](http://javascript.info/object-methods)|
-|6.   |Constructor Functions| [Constructor, Operator "new"](http://javascript.info/constructor-new)|
-|7.   |Methods of Primitives| | |
-|8.   |Arrays| | |
-|9.   |Array Methods| | |
-|10.   |Iterables| | |
-|11.   |Map and Set| | |
-|12.   |Object.keys, values, entries| | |
-|13.   |Destructuring Assignment| | |
-|14.   |Date and Time| | |
-|15.   |JavaScript Object Notation| | |
-|16.   |Recursion | | |
-|17.   |Rest parameters and spread operator | | |
-|18.   |Closure | | |
-|19.   |Global Object | | |
-|20.   |Function Object, NFE | | |
-|21.   |The "new" Funciton Syntax | | |
-|22.   |Scheduling | | |
-|23.   |Function Binding | | |
-|24.   |Currying and Partials | | |
+|1.   | Introduction | |
+|2.   | Values, Types, and Operators| | 
+|3.   | Program Structure | |
+|4.   | Functions | |
+|5.   | Data Structures: Objects and Arrays | |
+|6.   | Higher-order Functions | |
+|7.   | The Secret Life of Objects | |
+|8.   | Asynchronous Programming | |
+|9.   | The Document Object Model | | 
+|10.   | Handling Events | |
 
 ***
 
