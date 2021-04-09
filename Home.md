@@ -30,18 +30,18 @@ Students are required to cover all the material contained in this section before
 Students will be introduced to JavaScript from the very basic concepts to advanced topics with simple, but detailed explanations. This introduction assumes prior exposure to other programming languages and familiarity with concepts like OOP and FP. Students are also expected to be comfortable using the terminal for executing tasks like package installation. Students are free to adopt any Integrated Development Environment of their choosing. [VS Code](https://code.visualstudio.com/download) and [WebStorm](https://www.jetbrains.com/webstorm/download/) are recommended options.
  
 ### Presentation Slides
-[Introduction to JavaScript (Part I)](https://gitpitch.com)
+[Introduction to JavaScript](https://gitpitch.com)
 
 ### Lab Exercise
 [JavaScript Fundamentals](https://gitpitch.com)
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
-|1.   | Introduction | (https://eloquentjavascript.net/00_intro.html) |
-|2.   | Values, Types, and Operators| (https://eloquentjavascript.net/01_values.html) | 
-|3.   | Program Structure | (https://eloquentjavascript.net/02_program_structure.html) |
-|4.   | Functions | (https://eloquentjavascript.net/03_functions.html) |
-|5.   | Data Structures: Objects and Arrays | (https://eloquentjavascript.net/04_data.html) |
+|1.   | Introduction | [Introduction](https://eloquentjavascript.net/00_intro.html) |
+|2.   | Values, Types, and Operators| [Values, Types, and Operators](https://eloquentjavascript.net/01_values.html) | 
+|3.   | Program Structure | [Program Structure](https://eloquentjavascript.net/02_program_structure.html) |
+|4.   | Functions | [Functions](https://eloquentjavascript.net/03_functions.html) |
+|5.   | Data Structures: Objects and Arrays | [Data Structures: Objects and Arrays](https://eloquentjavascript.net/04_data.html) |
 |6.   | Higher-order Functions | (https://eloquentjavascript.net/05_higher_order.html) |
 |7.   | The Secret Life of Objects | (https://eloquentjavascript.net/06_object.html) |
 |8.   | Asynchronous Programming | (https://eloquentjavascript.net/11_async.html) |
