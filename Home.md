@@ -37,16 +37,16 @@ Students will be introduced to JavaScript from the very basic concepts to advanc
 
 |Item | Topic | Link |
 |----:|:--------|:-----|
-|1.   | Introduction | |
-|2.   | Values, Types, and Operators| | 
-|3.   | Program Structure | |
-|4.   | Functions | |
-|5.   | Data Structures: Objects and Arrays | |
-|6.   | Higher-order Functions | |
-|7.   | The Secret Life of Objects | |
-|8.   | Asynchronous Programming | |
-|9.   | The Document Object Model | | 
-|10.   | Handling Events | |
+|1.   | Introduction | (https://eloquentjavascript.net/00_intro.html) |
+|2.   | Values, Types, and Operators| (https://eloquentjavascript.net/01_values.html) | 
+|3.   | Program Structure | (https://eloquentjavascript.net/02_program_structure.html) |
+|4.   | Functions | (https://eloquentjavascript.net/03_functions.html) |
+|5.   | Data Structures: Objects and Arrays | (https://eloquentjavascript.net/04_data.html) |
+|6.   | Higher-order Functions | (https://eloquentjavascript.net/05_higher_order.html) |
+|7.   | The Secret Life of Objects | (https://eloquentjavascript.net/06_object.html) |
+|8.   | Asynchronous Programming | (https://eloquentjavascript.net/11_async.html) |
+|9.   | The Document Object Model | (https://eloquentjavascript.net/14_dom.html) | 
+|10.   | Handling Events | (https://eloquentjavascript.net/15_event.html) |
 
 ***
 
@@ -81,7 +81,7 @@ Building efficient web and mobile interfaces are often challenging and requires 
 ***
 
 ## Week 3: Introduction to React Part II
-Students will continue with more advanced topics in JavaScript ensuring a sound understanding of some of the more confusing concepts of the language.
+First, you'll learn how to configure and customize full-stack JavaScript environments. Next, you'll explore how to work with async data and manage an application state both internally and externally. Additionally, you'll dive into components context API, and learn how to use it with higher-order components, pure components, presentational and container components, and all components lifecycle methods. By the end of this course, you'll be able to efficiently use presentational and stateful React components in production.
 
 ### Resources
 [Official React Documentation (https://reactjs.org)]
