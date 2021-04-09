@@ -55,7 +55,7 @@ Students will be introduced to JavaScript from the very basic concepts to advanc
 Building efficient web and mobile interfaces are often challenging and requires the use of imperative logic. React enables you to declaratively describe user interfaces in terms of their state, and it will do the heavy lifting of natively building them for you. First, you will see how to design class components and stateful function components, how to one-way flow data and behavior in a component tree, and how to read and update state elements. Then, you will delve into modern JavaScript features used with React like arrow functions, destructuring rest and spread operators, classes, async/await, and more.
 
 ### Resources
-[Official React Documentation (https://reactjs.org)]
+[Official React Documentation] (https://reactjs.org)
  
 ### Presentation Slides
 [Introduction to React](https://gitpitch.com)
@@ -84,7 +84,7 @@ Building efficient web and mobile interfaces are often challenging and requires 
 First, you'll learn how to configure and customize full-stack JavaScript environments. Next, you'll explore how to work with async data and manage an application state both internally and externally. Additionally, you'll dive into components context API, and learn how to use it with higher-order components, pure components, presentational and container components, and all components lifecycle methods. By the end of this course, you'll be able to efficiently use presentational and stateful React components in production.
 
 ### Resources
-[Official React Documentation (https://reactjs.org)]
+[Official React Documentation] (https://reactjs.org)
 
 ### Presentation Slides
 [Introduction to React Part II](https://gitpitch.com)
